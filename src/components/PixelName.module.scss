@@ -275,6 +275,15 @@ section.namePix {
         }
     }
 }
+@media (prefers-reduced-motion: reduce) {
+    section.namePix div {
+        &:nth-child(n) {
+            table tr td {
+                animation: pixelLoadAnim 0ms ease-in-out;
+            }
+        }
+    }
+}
 
 /* MOBILE STYLES */
 @media screen and (max-width: 825px) {
