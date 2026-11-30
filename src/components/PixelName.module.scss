@@ -46,7 +46,7 @@ section.namePix {
         opacity: 0;
         transform: rotateY(0deg) scale(3, 3) skew(45deg, 45deg);
     }
-    75% {
+    80% {
         opacity: .1;
         transform: rotateY(0deg) scale(-3, -3) skew(45deg, 45deg);
     }
@@ -218,7 +218,7 @@ section.namePix {
         }
         &:nth-child(n + 7) {
             table tr td {
-                animation: pixelLoadAnim 1000ms ease-in-out;
+                animation: pixelLoadAnim 2000ms ease-in-out;
             }
         }
         &:nth-child(n + 8) {
@@ -253,7 +253,7 @@ section.namePix {
         }
         &:nth-child(n + 14) {
             table tr td {
-                animation: pixelLoadAnim 250ms ease-in-out;
+                animation: pixelLoadAnim 2000ms ease-in-out;
             }
         }
         &:nth-child(n + 15) {
