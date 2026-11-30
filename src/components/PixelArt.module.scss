@@ -58,16 +58,13 @@ section.pixelPanel:hover .pixelMan {
 }
 @keyframes pixelManTeleport {
     0% {
-        filter: drop-shadow(0 0 5em #FF0000) invert(.5);
-        
+        filter: blur(50px) drop-shadow(0 0 5em #FF0000) invert(.5);
     }
     50% {
-        filter: drop-shadow(0 0 1em #FF0000) invert(.75);
-        
+        filter: blur(0px) drop-shadow(0 0 1em #FF0000) invert(.75);
     }
     100% {
-        filter: drop-shadow(0 0 0 #FF0000) invert(0);
-        
+        filter: blur(0px) drop-shadow(0 0 0 #FF0000) invert(0);
     }
 }
 /* MAGICAL SWORD */
