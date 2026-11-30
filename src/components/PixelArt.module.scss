@@ -59,15 +59,15 @@ section.pixelPanel:hover .pixelMan {
 @keyframes pixelManTeleport {
     0% {
         filter: drop-shadow(0 0 5em #FF0000) invert(.5);
-        opacity: .05;
+        
     }
     50% {
         filter: drop-shadow(0 0 1em #FF0000) invert(.75);
-        opacity: .75;
+        
     }
     100% {
         filter: drop-shadow(0 0 0 #FF0000) invert(0);
-        opacity: .15;
+        
     }
 }
 /* MAGICAL SWORD */
