@@ -188,7 +188,7 @@ section.namePix {
         // LOAD ANIMATION
         &:nth-child(n + 1) {
             table tr td {
-                animation: pixelLoadAnim 0ms ease-in-out;
+                animation: pixelLoadAnim 500ms ease-in-out;
             }
         }
         &:nth-child(n + 2) {
@@ -208,7 +208,7 @@ section.namePix {
         }
         &:nth-child(n + 5) {
             table tr td {
-                animation: pixelLoadAnim 0ms ease-in-out;
+                animation: pixelLoadAnim 500ms ease-in-out;
             }
         }
         &:nth-child(n + 6) {
@@ -228,7 +228,7 @@ section.namePix {
         }
         &:nth-child(n + 9) {
             table tr td {
-                animation: pixelLoadAnim 0ms ease-in-out;
+                animation: pixelLoadAnim 500ms ease-in-out;
             }
         }
         &:nth-child(n + 10) {
@@ -248,7 +248,7 @@ section.namePix {
         }
         &:nth-child(n + 13) {
             table tr td {
-                animation: pixelLoadAnim 0ms ease-in-out;
+                animation: pixelLoadAnim 500ms ease-in-out;
             }
         }
         &:nth-child(n + 14) {
@@ -272,7 +272,7 @@ section.namePix {
     section.namePix div {
         &:nth-child(n) {
             table tr td {
-                animation: pixelLoadAnim 0ms ease-in-out;
+                animation: pixelLoadAnim 500ms ease-in-out;
             }
         }
     }
