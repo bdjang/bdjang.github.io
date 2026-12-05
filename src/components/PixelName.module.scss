@@ -5,14 +5,14 @@ section.namePix {
         width: auto;
         vertical-align: middle;
         table {
-            border-spacing: 1px;
+            border-spacing: 2px;
             border-collapse: separate;
             font-size: 0;
             tr {
                 td {
                     height: 8px;
                     width: 8px;
-                    transition: background-color 175ms ease-out, border-radius 250ms ease-out;
+                    transition: background-color 175ms ease-out, border-radius 250ms ease-out, transform 500ms ease-in-out;
                 }
             }
         }
