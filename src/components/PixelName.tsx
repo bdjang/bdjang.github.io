@@ -14,14 +14,22 @@ export default function PixelName({ colorOne, colorTwo }: PixelNameProps) { // P
 
     // 8.1.25: Avoid direct DOM manipulation in React. Using 'addEventListener' breaks React's control over the DOM - React does not know which elements to update when the prop changes. Use the following instead: <td bgcolor={colorOne}></td>
     // 8.2.25: Create changeColor function, pass function as a prop to all td cells using the onMouseEnter React synthetic event handler prop attribute
+    const zeroOneNum = Math.floor(Math.random() * 2);
     function changeColor(e: React.MouseEvent<HTMLTableCellElement>) {
         if (e.target instanceof HTMLTableCellElement) {
+            if (zeroOneNum == 0) {
+                e.target.style.transform = 'rotateX(360deg)';
+            }
             if (e.target.style.backgroundColor == pixelInitialColor) {
                 e.target.style.backgroundColor = colorOne;
-                e.target.style.borderRadius = '50%';
+                if (zeroOneNum == 1) {
+                    e.target.style.transform = 'rotateY(0deg) scale(-3, -3) skew(45deg, 45deg)';
+                }
             } else if (e.target.style.backgroundColor == pixelEmptyColor) {
                 e.target.style.backgroundColor = colorTwo;
-                e.target.style.borderRadius = '50%';
+                if (zeroOneNum == 1) {
+                    e.target.style.transform = 'rotateY(0deg) scale(-3, -3) skew(-45deg, -45deg)';
+                }
             }
         }
     }
